@@ -1,6 +1,8 @@
 using System.Linq;
-using System.Web.Http;
 using MyLegacyApp.Repositories;
+using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.Hosting;
+
 
 namespace MyLegacyApp.Controllers
 {
@@ -10,37 +12,38 @@ namespace MyLegacyApp.Controllers
     /// <remarks>
     /// Provides endpoints to list available cities and to retrieve forecast data for a given city id.
     /// Usage examples:
-    /// 
+    ///
     /// GET list of cities:
     /// curl -s http://localhost:port/api/weather/cities
-    /// 
+    ///
     /// Sample response (JSON):
     /// [
     ///   { "Id": "nyc", "Name": "New York", "State": "NY", "Latitude": 40.7128, "Longitude": -74.0060 },
     ///   { "Id": "la",  "Name": "Los Angeles", "State": "CA", "Latitude": 34.0522, "Longitude": -118.2437 }
     /// ]
-    /// 
+    ///
     /// GET forecast for a city:
     /// curl -s http://localhost:port/api/weather/forecast/nyc
-    /// 
+    ///
     /// Sample response (JSON):
     /// [
     ///   { "Date": "2026-01-28", "Summary": "Cloudy", "TemperatureC": 2 },
     ///   { "Date": "2026-01-29", "Summary": "Sunny",  "TemperatureC": 5 }
     /// ]
     /// </remarks>
-    [RoutePrefix("api/weather")]
-    public class WeatherController : ApiController
-    {
+    [Route("api/weather")]
+    [ApiController]
+    [Route("[controller]")]
+    public class WeatherController :ControllerBase    {
         private readonly IWeatherRepository _repo;
 
         /// <summary>
         /// Creates a new instance of the WeatherController.
         /// The controller uses the LocalDB-backed repository by default.
         /// </summary>
-        public WeatherController()
+        public WeatherController(Microsoft.AspNetCore.Hosting.IWebHostEnvironment env)
         {
-            _repo = new LocalDbWeatherRepository();
+            _repo = new LocalDbWeatherRepository(env);
         }
 
         /// <summary>
@@ -52,7 +55,7 @@ namespace MyLegacyApp.Controllers
         /// </example>
         [HttpGet]
         [Route("cities")]
-        public IHttpActionResult Cities()
+        public IActionResult Cities()
         {
             var cities = _repo.GetCities();
             return Ok(cities);
@@ -68,7 +71,7 @@ namespace MyLegacyApp.Controllers
         /// </example>
         [HttpGet]
         [Route("forecast/{id}")]
-        public IHttpActionResult Forecast(string id)
+        public IActionResult Forecast(string id)
         {
             var city = _repo.GetCityById(id);
             if (city == null) return NotFound();

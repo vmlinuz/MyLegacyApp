@@ -1,11 +1,12 @@
 using System;
 using System.Collections.Generic;
 using System.Data;
-using System.Data.SqlClient;
 using System.IO;
 using System.Linq;
-using System.Web.Hosting;
+using Microsoft.AspNetCore.Hosting;
 using MyLegacyApp.Models;
+using Microsoft.Data.SqlClient;
+
 
 namespace MyLegacyApp.Repositories
 {
@@ -15,9 +16,9 @@ namespace MyLegacyApp.Repositories
         private readonly string _attachConnectionString;
         private readonly string _masterConnectionString = "Data Source=(LocalDB)\\MSSQLLocalDB;Integrated Security=True;";
 
-        public LocalDbWeatherRepository()
+        public LocalDbWeatherRepository(IWebHostEnvironment env)
         {
-            _dbFilePath = HostingEnvironment.MapPath("~/App_Data/weather.mdf");
+            _dbFilePath = Path.Combine(env.ContentRootPath, "App_Data", "weather.mdf");
             _attachConnectionString = $"Data Source=(LocalDB)\\MSSQLLocalDB;AttachDbFilename={_dbFilePath};Integrated Security=True;Connect Timeout=30;";
             EnsureDatabase();
         }

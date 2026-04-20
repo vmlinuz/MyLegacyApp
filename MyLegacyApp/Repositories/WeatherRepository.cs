@@ -1,7 +1,7 @@
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
-using System.Web.Hosting;
+using Microsoft.AspNetCore.Hosting;
 using MyLegacyApp.Models;
 using Newtonsoft.Json;
 
@@ -12,9 +12,9 @@ namespace MyLegacyApp.Repositories
         private readonly string _dbPath;
         private readonly object _lock = new object();
 
-        public WeatherRepository()
+        public WeatherRepository(IWebHostEnvironment env)
         {
-            _dbPath = HostingEnvironment.MapPath("~/App_Data/weather.json");
+            _dbPath = Path.Combine(env.ContentRootPath, "App_Data", "weather.json");
         }
 
         private List<City> Load()
