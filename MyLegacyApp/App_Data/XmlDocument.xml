@@ -1,0 +1,54 @@
+<?xml version="1.0"?>
+<doc>
+  <assembly>
+    <name>MyLegacyApp</name>
+  </assembly>
+  <members>
+    <member name="T:MyLegacyApp.Controllers.WeatherController">
+      <summary>Weather API controller. Provides endpoints to list available cities and to retrieve forecast data for a given city id.</summary>
+    </member>
+
+    <member name="M:MyLegacyApp.Controllers.WeatherController.Cities">
+      <summary>Returns the list of supported cities where forecasts are available.</summary>
+      <returns>Array of city objects containing Id, Name, State, Latitude, and Longitude. Example: [{ "Id": "nyc", "Name": "New York", "State": "NY" }]</returns>
+    </member>
+
+    <member name="M:MyLegacyApp.Controllers.WeatherController.Forecast(System.String)">
+      <summary>Returns the weather forecast for a specific city id.</summary>
+      <param name="id">City id (case-sensitive string identifier). Example: "nyc"</param>
+      <returns>Array of forecast entries for the requested city or 404 if not found. Example: [{ "Date": "2026-01-28", "Summary": "Cloudy", "TemperatureC": 2 }]</returns>
+    </member>
+
+    <member name="T:MyLegacyApp.Models.City">
+      <summary>Represents a city where weather forecasts are available.</summary>
+    </member>
+    <member name="P:MyLegacyApp.Models.City.Id">
+      <summary>City identifier used in API routes. Examples: "nyc", "la".</summary>
+    </member>
+    <member name="P:MyLegacyApp.Models.City.Name">
+      <summary>Human readable city name.</summary>
+    </member>
+    <member name="P:MyLegacyApp.Models.City.State">
+      <summary>State or region code (if applicable).</summary>
+    </member>
+    <member name="P:MyLegacyApp.Models.City.Latitude">
+      <summary>Latitude coordinate.</summary>
+    </member>
+    <member name="P:MyLegacyApp.Models.City.Longitude">
+      <summary>Longitude coordinate.</summary>
+    </member>
+
+    <member name="T:MyLegacyApp.Models.Forecast">
+      <summary>Represents a single-day forecast entry.</summary>
+    </member>
+    <member name="P:MyLegacyApp.Models.Forecast.Date">
+      <summary>Date of the forecast in ISO format (yyyy-MM-dd).</summary>
+    </member>
+    <member name="P:MyLegacyApp.Models.Forecast.Summary">
+      <summary>Short text summary of the weather (e.g., "Sunny", "Cloudy").</summary>
+    </member>
+    <member name="P:MyLegacyApp.Models.Forecast.TemperatureC">
+      <summary>Temperature in degrees Celsius.</summary>
+    </member>
+  </members>
+</doc>

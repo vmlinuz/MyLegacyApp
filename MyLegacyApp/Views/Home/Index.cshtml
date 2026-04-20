@@ -1,0 +1,21 @@
+﻿<main>
+    <section class="row" aria-labelledby="appTitle">
+        <h1 id="appTitle">Weather Forecast Web App</h1>
+        <p class="lead">This application demonstrates modernizing a legacy .NET Framework web app using AWS Transform to a modern .NET web app. The web app contains two API endpoints - one for retrieving and displaying the cities that their weather data is included in the website, and the second one is for showing the weather forecaset for a given city.</p>
+        <p>The data is stored in a localDB file as part of the project. Note that the database will not be modernized as part of the process, although it can later be migrated to a fully managed cloud-native database.</p>
+        </p>
+        <p>This web app is part of the <b>Modernizing applications using AWS Transform</b> course, one of the many courses created by <a href="https://www.memilavi.com">Memi Lavi</a>, an experienced cloud and software architect, with hundsres of thousands of students from all over the world.</p>
+        <p><a href="/api/weather/cities" class="btn btn-primary btn-md">View available cities &raquo;</a></p>
+    </section>
+    <div class="row mt-4">
+        <section class="col-md-6" aria-labelledby="usageTitle">
+            <h2 id="usageTitle">Quick API Usage</h2>
+            <p>List cities: <code>GET /api/weather/cities</code></p>
+            <p>Get forecast: <code>GET /api/weather/forecast/{id}</code> (example: <code>/api/weather/forecast/nyc</code>)</p>
+        </section>
+        <section class="col-md-6" aria-labelledby="modernizationTitle">
+            <h2 id="modernizationTitle">Modernization</h2>
+            <p>Using AWS Transform, we'll modernize this legacy web app and move it to a modern version of .NET, which can be run in the cloud, on Linux.</p>
+        </section>
+    </div>
+</main>

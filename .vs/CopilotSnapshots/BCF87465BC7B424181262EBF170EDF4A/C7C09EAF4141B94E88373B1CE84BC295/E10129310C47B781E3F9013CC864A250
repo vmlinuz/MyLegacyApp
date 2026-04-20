@@ -1,0 +1,11 @@
+﻿using System.Collections.Generic;
+using MyLegacyApp.Models;
+
+namespace MyLegacyApp.Repositories
+{
+    public interface IWeatherRepository
+    {
+        IEnumerable<City> GetCities();
+        City GetCityById(string id);
+    }
+}

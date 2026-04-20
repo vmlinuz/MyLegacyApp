@@ -1,0 +1,34 @@
+﻿using System.Linq;
+using System.Web.Http;
+using MyLegacyApp.Repositories;
+
+namespace MyLegacyApp.Controllers
+{
+    [RoutePrefix("api/weather")]
+    public class WeatherController : ApiController
+    {
+        private readonly IWeatherRepository _repo;
+
+        public WeatherController()
+        {
+            _repo = new WeatherRepository();
+        }
+
+        [HttpGet]
+        [Route("cities")]
+        public IHttpActionResult Cities()
+        {
+            var cities = _repo.GetCities();
+            return Ok(cities);
+        }
+
+        [HttpGet]
+        [Route("forecast/{id}")]
+        public IHttpActionResult Forecast(string id)
+        {
+            var city = _repo.GetCityById(id);
+            if (city == null) return NotFound();
+            return Ok(city.Forecasts);
+        }
+    }
+}

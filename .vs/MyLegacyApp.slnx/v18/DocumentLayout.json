@@ -1,0 +1,199 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\memil\\source\\repos\\MyLegacyApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{69E8C4E2-14B6-4E51-828B-152A7071B4B8}|MyLegacyApp\\MyLegacyApp.csproj|C:\\Users\\memil\\source\\repos\\MyLegacyApp\\mylegacyapp\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{69E8C4E2-14B6-4E51-828B-152A7071B4B8}|MyLegacyApp\\MyLegacyApp.csproj|solutionrelative:mylegacyapp\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69E8C4E2-14B6-4E51-828B-152A7071B4B8}|MyLegacyApp\\MyLegacyApp.csproj|c:\\users\\memil\\source\\repos\\mylegacyapp\\mylegacyapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{69E8C4E2-14B6-4E51-828B-152A7071B4B8}|MyLegacyApp\\MyLegacyApp.csproj|solutionrelative:mylegacyapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69E8C4E2-14B6-4E51-828B-152A7071B4B8}|MyLegacyApp\\MyLegacyApp.csproj|c:\\users\\memil\\source\\repos\\mylegacyapp\\mylegacyapp\\repositories\\localdbweatherrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69E8C4E2-14B6-4E51-828B-152A7071B4B8}|MyLegacyApp\\MyLegacyApp.csproj|solutionrelative:mylegacyapp\\repositories\\localdbweatherrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69E8C4E2-14B6-4E51-828B-152A7071B4B8}|MyLegacyApp\\MyLegacyApp.csproj|C:\\Users\\memil\\source\\repos\\MyLegacyApp\\mylegacyapp\\controllers\\weathercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69E8C4E2-14B6-4E51-828B-152A7071B4B8}|MyLegacyApp\\MyLegacyApp.csproj|solutionrelative:mylegacyapp\\controllers\\weathercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69E8C4E2-14B6-4E51-828B-152A7071B4B8}|MyLegacyApp\\MyLegacyApp.csproj|C:\\Users\\memil\\source\\repos\\MyLegacyApp\\mylegacyapp\\models\\city.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69E8C4E2-14B6-4E51-828B-152A7071B4B8}|MyLegacyApp\\MyLegacyApp.csproj|solutionrelative:mylegacyapp\\models\\city.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69E8C4E2-14B6-4E51-828B-152A7071B4B8}|MyLegacyApp\\MyLegacyApp.csproj|C:\\Users\\memil\\source\\repos\\MyLegacyApp\\mylegacyapp\\models\\forecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69E8C4E2-14B6-4E51-828B-152A7071B4B8}|MyLegacyApp\\MyLegacyApp.csproj|solutionrelative:mylegacyapp\\models\\forecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69E8C4E2-14B6-4E51-828B-152A7071B4B8}|MyLegacyApp\\MyLegacyApp.csproj|C:\\Users\\memil\\source\\repos\\MyLegacyApp\\mylegacyapp\\repositories\\iweatherrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69E8C4E2-14B6-4E51-828B-152A7071B4B8}|MyLegacyApp\\MyLegacyApp.csproj|solutionrelative:mylegacyapp\\repositories\\iweatherrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69E8C4E2-14B6-4E51-828B-152A7071B4B8}|MyLegacyApp\\MyLegacyApp.csproj|C:\\Users\\memil\\source\\repos\\MyLegacyApp\\mylegacyapp\\repositories\\weatherrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69E8C4E2-14B6-4E51-828B-152A7071B4B8}|MyLegacyApp\\MyLegacyApp.csproj|solutionrelative:mylegacyapp\\repositories\\weatherrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69E8C4E2-14B6-4E51-828B-152A7071B4B8}|MyLegacyApp\\MyLegacyApp.csproj|C:\\Users\\memil\\source\\repos\\MyLegacyApp\\mylegacyapp\\areas\\helppage\\app_start\\helppageconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69E8C4E2-14B6-4E51-828B-152A7071B4B8}|MyLegacyApp\\MyLegacyApp.csproj|solutionrelative:mylegacyapp\\areas\\helppage\\app_start\\helppageconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69E8C4E2-14B6-4E51-828B-152A7071B4B8}|MyLegacyApp\\MyLegacyApp.csproj|C:\\Users\\memil\\source\\repos\\MyLegacyApp\\mylegacyapp\\app_data\\xmldocument.xml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{69E8C4E2-14B6-4E51-828B-152A7071B4B8}|MyLegacyApp\\MyLegacyApp.csproj|solutionrelative:mylegacyapp\\app_data\\xmldocument.xml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69E8C4E2-14B6-4E51-828B-152A7071B4B8}|MyLegacyApp\\MyLegacyApp.csproj|C:\\Users\\memil\\source\\repos\\MyLegacyApp\\mylegacyapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69E8C4E2-14B6-4E51-828B-152A7071B4B8}|MyLegacyApp\\MyLegacyApp.csproj|solutionrelative:mylegacyapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\memil\\source\\repos\\MyLegacyApp\\MyLegacyApp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "MyLegacyApp\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\memil\\source\\repos\\MyLegacyApp\\MyLegacyApp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "MyLegacyApp\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-28T15:38:36.883Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\memil\\source\\repos\\MyLegacyApp\\MyLegacyApp\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "MyLegacyApp\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\memil\\source\\repos\\MyLegacyApp\\MyLegacyApp\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "MyLegacyApp\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAmwAYAAACXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-28T15:22:56.521Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\memil\\source\\repos\\MyLegacyApp\\MyLegacyApp\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "MyLegacyApp\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\memil\\source\\repos\\MyLegacyApp\\MyLegacyApp\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "MyLegacyApp\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T15:22:45.992Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IWeatherRepository.cs",
+              "DocumentMoniker": "C:\\Users\\memil\\source\\repos\\MyLegacyApp\\MyLegacyApp\\Repositories\\IWeatherRepository.cs",
+              "RelativeDocumentMoniker": "MyLegacyApp\\Repositories\\IWeatherRepository.cs",
+              "ToolTip": "C:\\Users\\memil\\source\\repos\\MyLegacyApp\\MyLegacyApp\\Repositories\\IWeatherRepository.cs",
+              "RelativeToolTip": "MyLegacyApp\\Repositories\\IWeatherRepository.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAMBUwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T12:52:01.108Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Forecast.cs",
+              "DocumentMoniker": "C:\\Users\\memil\\source\\repos\\MyLegacyApp\\MyLegacyApp\\Models\\Forecast.cs",
+              "RelativeDocumentMoniker": "MyLegacyApp\\Models\\Forecast.cs",
+              "ToolTip": "C:\\Users\\memil\\source\\repos\\MyLegacyApp\\MyLegacyApp\\Models\\Forecast.cs",
+              "RelativeToolTip": "MyLegacyApp\\Models\\Forecast.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAMBUwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T12:51:56.669Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "City.cs",
+              "DocumentMoniker": "C:\\Users\\memil\\source\\repos\\MyLegacyApp\\MyLegacyApp\\Models\\City.cs",
+              "RelativeDocumentMoniker": "MyLegacyApp\\Models\\City.cs",
+              "ToolTip": "C:\\Users\\memil\\source\\repos\\MyLegacyApp\\MyLegacyApp\\Models\\City.cs",
+              "RelativeToolTip": "MyLegacyApp\\Models\\City.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAMBUwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T12:51:53.11Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LocalDbWeatherRepository.cs",
+              "DocumentMoniker": "C:\\Users\\memil\\source\\repos\\MyLegacyApp\\MyLegacyApp\\Repositories\\LocalDbWeatherRepository.cs",
+              "RelativeDocumentMoniker": "MyLegacyApp\\Repositories\\LocalDbWeatherRepository.cs",
+              "ToolTip": "C:\\Users\\memil\\source\\repos\\MyLegacyApp\\MyLegacyApp\\Repositories\\LocalDbWeatherRepository.cs",
+              "RelativeToolTip": "MyLegacyApp\\Repositories\\LocalDbWeatherRepository.cs",
+              "ViewState": "AgIAAEgBAAAAAAAAAAAowGoBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T12:55:09.693Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "HelpPageConfig.cs",
+              "DocumentMoniker": "C:\\Users\\memil\\source\\repos\\MyLegacyApp\\MyLegacyApp\\Areas\\HelpPage\\App_Start\\HelpPageConfig.cs",
+              "RelativeDocumentMoniker": "MyLegacyApp\\Areas\\HelpPage\\App_Start\\HelpPageConfig.cs",
+              "ToolTip": "C:\\Users\\memil\\source\\repos\\MyLegacyApp\\MyLegacyApp\\Areas\\HelpPage\\App_Start\\HelpPageConfig.cs",
+              "RelativeToolTip": "MyLegacyApp\\Areas\\HelpPage\\App_Start\\HelpPageConfig.cs",
+              "ViewState": "AgIAAIoAAAAAAAAAAEBVwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T15:18:17.256Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "XmlDocument.xml",
+              "DocumentMoniker": "C:\\Users\\memil\\source\\repos\\MyLegacyApp\\MyLegacyApp\\App_Data\\XmlDocument.xml",
+              "RelativeDocumentMoniker": "MyLegacyApp\\App_Data\\XmlDocument.xml",
+              "ToolTip": "C:\\Users\\memil\\source\\repos\\MyLegacyApp\\MyLegacyApp\\App_Data\\XmlDocument.xml",
+              "RelativeToolTip": "MyLegacyApp\\App_Data\\XmlDocument.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2026-01-28T15:19:36.673Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "WeatherRepository.cs",
+              "DocumentMoniker": "C:\\Users\\memil\\source\\repos\\MyLegacyApp\\MyLegacyApp\\Repositories\\WeatherRepository.cs",
+              "RelativeDocumentMoniker": "MyLegacyApp\\Repositories\\WeatherRepository.cs",
+              "ToolTip": "C:\\Users\\memil\\source\\repos\\MyLegacyApp\\MyLegacyApp\\Repositories\\WeatherRepository.cs",
+              "RelativeToolTip": "MyLegacyApp\\Repositories\\WeatherRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T12:52:06.033Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WeatherController.cs",
+              "DocumentMoniker": "C:\\Users\\memil\\source\\repos\\MyLegacyApp\\MyLegacyApp\\Controllers\\WeatherController.cs",
+              "RelativeDocumentMoniker": "MyLegacyApp\\Controllers\\WeatherController.cs",
+              "ToolTip": "C:\\Users\\memil\\source\\repos\\MyLegacyApp\\MyLegacyApp\\Controllers\\WeatherController.cs",
+              "RelativeToolTip": "MyLegacyApp\\Controllers\\WeatherController.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAgwE4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T12:52:10.174Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
