@@ -71,16 +71,6 @@ app.UseAuthorization();
 // Endpoint / route registrations
 // ---------------------------------------------------------------------------
 
-// Replaces AreaRegistration.RegisterAllAreas().
-// Register area routes before the default controller route so area-prefixed
-// URLs resolve correctly.  Add one MapAreaControllerRoute call per area; if
-// no Areas folder is used at runtime this call is a no-op.
-app.MapAreaControllerRoute(
-    name: "areas",
-    areaName: "{area:exists}",
-    pattern: "{area}/{controller=Home}/{action=Index}/{id?}");
-
-// Replaces WebApiConfig: config.MapHttpAttributeRoutes() + config.Routes.MapHttpRoute("DefaultApi", ...)
 // Attribute-routed API controllers (e.g., WeatherController with [Route("api/weather")])
 // are automatically discovered by MapControllers().
 app.MapControllers();
